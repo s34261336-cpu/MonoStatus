@@ -1,6 +1,6 @@
 const { Bot } = require("node-telegram-bot-api");
 
-const SITE_URL = "https://monogram.de1.netrun.io";
+const SITE_URL = "bot-1796412746-9253-lubluboga301-gmail-c.bothost.tech";
 const CHECK_INTERVAL_MS = 240_000;
 const REQUEST_TIMEOUT_MS = 15_000;
 
